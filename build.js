@@ -1343,7 +1343,7 @@ for (const card of content.cards) {
   const draw = PLACEHOLDER_ART[card.id];
   if (draw) write(card.artPlaceholder, draw());
 }
-write('index.html', indexPage());
+write('qa/cards.html', indexPage());   // the card sheet the renders are captured from; the site's index.html is the hand-built redesign
 write('qa/detail.html', detailPage());
 const allCards = [...content.cards, ...content.skills];
 const missing = allCards.filter(c => !exists(c.art) && !exists(c.artPlaceholder)).map(c => c.artPlaceholder);

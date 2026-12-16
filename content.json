@@ -4,7 +4,7 @@
     "name": "Jaspal Singh",
     "headline": "Incentives Engineer at Anthropic. Founder, Qotiv.",
     "thesis": "10+ years in GTM. Now I engineer it.",
-    "body": "My career has been spent inside companies at the steepest part of their growth curve, learning firsthand how a revenue organization has to be rebuilt at every order of magnitude. I joined Clio early and was there as it crossed into unicorn territory. At Deel, an early employee through the climb from $30M to $1B in ARR, I moved from selling into revenue strategy and operations and came to own compensation for roughly 500 reps around the world. At Engine, as Director of Revenue Strategy and Operations, I helped double the sales team and built the compensation infrastructure that let it scale without breaking. Today I'm an Incentives Engineer at Anthropic, building the compensation frameworks its go-to-market teams run on. I'm also the founder of Qotiv, a comprehensive compensation platform for deal-based and usage-based commissions.",
+    "body": "My career has been spent inside companies at the steepest part of their growth curve, learning firsthand how a revenue organization has to be rebuilt at every order of magnitude. I joined Clio early and was there as it crossed into unicorn territory. At Deel, an early employee through the climb from $30M to $1B in ARR, I moved from selling into revenue strategy and operations and came to own compensation for 1,000+ reps around the world. At Engine, as Director of Revenue Strategy and Operations, I helped double the sales team and built the compensation infrastructure that let it scale without breaking. Today I'm an Incentives Engineer at Anthropic, building the compensation frameworks its go-to-market teams run on. I'm also the founder of Qotiv, a comprehensive compensation platform for deal-based and usage-based commissions.",
     "photo": "assets/photo.jpg",
     "photoAlt": "Jaspal Singh",
     "links": [
@@ -84,7 +84,7 @@
       "company": "Deel",
       "city": "Toronto",
       "dates": "Sep 2022 – Jan 2025",
-      "text": "Senior Analyst, then Manager, then Senior Manager. Owned sales compensation for roughly 500 reps globally and mapped the sales funnel for every product launch. Managed the revenue tech stack and process improvements, and served as interim sales operations leader from November 2022 to February 2023.",
+      "text": "Senior Analyst, then Manager, then Senior Manager. Owned sales compensation for 1,000+ reps globally and mapped the sales funnel for every product launch. Managed the revenue tech stack and process improvements, and served as interim sales operations leader from November 2022 to February 2023.",
       "art": "assets/art/art-04-deel-revops.jpg",
       "artPlaceholder": "assets/art/placeholder-04-deel-revops.svg",
       "logo": "assets/logos/deel.png",
@@ -101,7 +101,7 @@
       "company": "Deel",
       "city": "Toronto",
       "dates": "Nov 2021 – Sep 2022",
-      "text": "Sold global hiring, payroll and employer-of-record services to small and mid-sized businesses. Full cycle from outbound and discovery through demo and close, helping companies hire legally in new countries and pay in more than 120 currencies.",
+      "text": "Sold global hiring (Contractor, EOR, Payroll) across 100+ countries to small and mid-sized businesses. Full cycle from outbound and discovery through demo and close.",
       "art": "assets/art/art-05-deel-ae.jpg",
       "artPlaceholder": "assets/art/placeholder-05-deel-ae.svg",
       "logo": "assets/logos/deel.png",
@@ -157,6 +157,18 @@
       "setCode": "JS-EN008",
       "art": "assets/art/art-08-gtm-engineer.jpg",
       "artPlaceholder": "assets/art/placeholder-08-gtm-engineer.svg"
+    },
+    {
+      "id": "public-speaking",
+      "type": "rare",
+      "kindLabel": "Ultra Rare",
+      "foil": true,
+      "group": "On Stage",
+      "name": "Public Speaking",
+      "text": "Keynotes, panels, fireside chats and workshops, on any topic. Prepared or off the cuff, holds a room’s attention and lands the point, for ten people or a thousand.",
+      "setCode": "JS-EN018",
+      "art": "assets/art/art-18-public-speaking.jpg",
+      "artPlaceholder": "assets/art/placeholder-18-public-speaking.svg"
     },
     {
       "id": "comp-plan-design",
@@ -247,6 +259,16 @@
       "setCode": "JS-EN017",
       "art": "assets/art/art-17-data-analysis.jpg",
       "artPlaceholder": "assets/art/placeholder-17-data-analysis.svg"
+    },
+    {
+      "id": "team-leadership",
+      "type": "spell",
+      "group": "Leadership",
+      "name": "Team Leadership",
+      "text": "Leads revenue operations teams through steep growth. Ran the operations team across five areas at Engine, from new business sales to compensation, and stepped in as interim sales operations leader at Deel.",
+      "setCode": "JS-EN019",
+      "art": "assets/art/art-19-team-leadership.jpg",
+      "artPlaceholder": "assets/art/placeholder-19-team-leadership.svg"
     }
   ],
   "footer": {

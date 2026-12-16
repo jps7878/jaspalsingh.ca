@@ -1,12 +1,27 @@
 # jaspalsingh.ca — handoff
 
-Last updated 2026-11-15 (layout rethink in progress; no site code has changed since `4408b1e`). Site is LIVE at https://jaspalsingh.ca on GitHub Pages with a valid certificate and HTTPS enforced.
+Last updated 2026-12-15: the redesign is LIVE (sealed pack → your six → full set). The sections below "Redesign (live)" describe the old generated page and are history.
 
 ## Where things stand (read this first)
 
 - **The lag fix is confirmed.** Jas checked on 2026-11-15: fixed.
 - **A layout rethink is open and nothing is built.** Jas said the layout "is not fully coherent" and that the project "looks cool but doesn't translate well". Three directions were mocked up with the real cards. He is refining the mockup page himself and will come back with the final design. See "Layout rethink" below. Do not start building from this handoff alone: the design he returns with is the brief.
 - The Projects ledger, the previous "next up", is folded into the rethink.
+
+## Redesign (live, 2026-12-15)
+
+- `index.html` is now a HAND-BUILT single page, not build.js output. It is one self-contained file (CSS and JS inline). Fonts come from Google Fonts: Archivo 800 for display, Plus Jakarta Sans for body. The page is white (#F7F7F4) with black text and one blue accent, #2B50E8.
+  1. **The pack:** a giant "Jaspal" with "Singh" in blue, a sealed silver pack, the intro with the Anthropic lead, three numbers, the ID card with the photo, and a logo career line in the bottom bar. One click or tap on the pack (or the button, Next, or Enter) tears it open.
+  2. **Your six:** the six career cards fan out into a tile row. The giant era word changes per card: Sold / Ran / Built / Engineering, then "it.". Each card shows its full text, numbers and company logo beside it.
+  3. **Full set / About me:** a portrait, the bio and links, a featured public speaking band (card + two stage photos), then all 18 cards (6 roles, 12 skills) with a click-to-read viewer, and the credit line "Creative direction by Jaspal Singh · Built by Claude".
+- Motion is transform/opacity only. Test hooks: `?still` (no motion), `?open`, `?open=<id>`, `?open&t=<ms>` (a frame of the opening), `?tilt=x,y`.
+- Images:
+  - `assets/cards/<id>.webp`: card renders at 1180x1720.
+  - `assets/photos/`: portrait, avatar, two stage photos. The Stage 2 slide figure is blurred on purpose: keep employer figures off the site.
+  - `assets/logos/`: white marks, inked with CSS masks, plus `claude.svg`.
+  - `assets/og.png`: the share image, screen 1 at 1200x630.
+- Changing a card: edit `content.json` and run `node build.js`, which now writes the card sheet to `qa/cards.html` and no longer touches `index.html`. Re-capture with `qa/stage/_capture.py` (gitignored) and copy the new `<id>.webp` into `assets/cards/`. Card text shown on the page also lives in `index.html`, in the CARDS array and the full set's `data-text`, so change it in both places.
+- Copy rules: card text is plain and specific. Skill cards describe the skill, not past jobs. Anthropic is described by role only, with no company figures.
 
 ## What this is
 
@@ -15,7 +30,7 @@ Jas's personal brand site. Concept: an homage to Yu-Gi-Oh trading cards. Career 
 ## Repo and deploy
 
 - Repo: `~/jaspalsingh.ca`, GitHub `jps7878/jaspalsingh.ca` (PUBLIC; Jas decided to stay public so free GitHub Pages works). Work directly on `main`; `git push origin main` deploys in about a minute.
-- Zero-dependency Node generator: `node build.js` reads `content.json` and writes `index.html` (committed) plus `qa/detail.html`. Never edit `index.html` by hand.
+- Zero-dependency Node generator: `node build.js` reads `content.json` and writes the card sheet `qa/cards.html` plus `qa/detail.html` (both gitignored); the card images are captured from it. The live `index.html` is hand-built (see "Redesign (live)").
 - Domain: registered at Network Solutions; DNS there points the apex at the four GitHub Pages A records and `www` CNAME at `jps7878.github.io`. `CNAME` file in the repo pins the custom domain. GitHub auto-commits `CNAME` changes when the domain is touched via the API; if a push is rejected as non-fast-forward, `git fetch` and merge (a merge is safe with a dirty tree; a rebase is not).
 - A Cloudflare migration (Cloudflare Pages + private repo) was discussed and parked once HTTPS worked. Steps are in the session history if Jas revisits it; the only motivation left is repo privacy.
 
